@@ -1,4 +1,4 @@
-# Project 7C0 Website
+﻿# Project 7C0 Website
 
 Site estático responsivo em HTML, CSS e JavaScript para o Projeto 7C0.
 
@@ -68,4 +68,4 @@ Também há pontos de marcação HTML que devem ser revisados antes de publicaç
 
 ## Licença
 
-O repositório ainda não possui um arquivo de licença. Até que uma licença seja adicionada, o código e os assets permanecem protegidos pelos direitos autorais do autor e não devem ser considerados software de código aberto.
+Este projeto está licenciado sob a GNU General Public License v3.0 (GPLv3). Consulte `LICENSE` para os termos completos.
