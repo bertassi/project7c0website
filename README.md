@@ -1,71 +1,106 @@
-﻿# Project 7C0 Website
+# Project 7C0 Website
 
-Site estático responsivo em HTML, CSS e JavaScript para o Projeto 7C0.
+Site estático em HTML, CSS e JavaScript para o projeto **7C0**, com páginas institucionais, imagens locais e recursos gráficos preservados.
 
-## Sobre o projeto
+## Status
 
-O site possui quatro páginas:
+Estado atual: **funcional como site estático**.
 
-- `index.html`: página inicial;
-- `about.html`: página Sobre;
-- `team.html`: página Equipe;
-- `source.html`: página Código-Fonte.
+O projeto possui:
 
-O layout usa imagens em `img/`, estilos em `css/style.css` e um script auxiliar em `js/scripts.js`.
+- página inicial;
+- página “Sobre”;
+- página de equipe;
+- página de código-fonte ou recursos;
+- CSS e JavaScript locais;
+- imagens e arquivos gráficos de apoio;
+- licença GPLv3.
+
+Não há backend, build, testes automatizados ou dependências externas obrigatórias.
+
+O site ainda contém conteúdo demonstrativo e pontos de marcação HTML que precisam ser revisados antes de publicação.
+
+## Como Executar
+
+Abra diretamente o arquivo:
+
+```text
+index.html
+```
+
+Também é possível rodar um servidor estático na raiz do projeto:
+
+```bash
+python -m http.server 8000
+```
+
+Depois acesse:
+
+```text
+http://localhost:8000/
+```
+
+## Estrutura
+
+```text
+project7c0website/
+|-- index.html
+|-- about.html
+|-- team.html
+|-- source.html
+|-- css/
+|   `-- style.css
+|-- js/
+|   `-- scripts.js
+|-- img/
+|-- resources/
+|-- LICENSE
+`-- README.md
+```
+
+## Arquivos Principais
+
+| Arquivo | Função |
+| --- | --- |
+| `index.html` | Página inicial. |
+| `about.html` | Página sobre o projeto. |
+| `team.html` | Página da equipe. |
+| `source.html` | Página relacionada ao código-fonte ou recursos. |
+| `css/style.css` | Estilos do site. |
+| `js/scripts.js` | JavaScript local do site. |
+| `img/` | Imagens usadas na interface. |
+| `resources/` | Recursos gráficos originais preservados. |
 
 ## Tecnologias
 
 - HTML;
 - CSS3;
 - JavaScript;
-- assets de imagem e arquivos-fonte gráficos em `resources/`.
+- imagens locais;
+- assets gráficos editáveis em `resources/`.
 
-## Como executar
+## Limitações Conhecidas
 
-Nenhuma instalação ou build é necessária.
+- O site é estático.
+- Há blocos `Lorem ipsum` em páginas do site.
+- Há formulários que apontam para `process.php` e `getaquote.php`, arquivos que não fazem parte do repositório.
+- Há marcação HTML a revisar em `source.html`, especialmente formulários.
+- Há fechamento de link a revisar em `team.html`.
+- Não há testes automatizados.
+- Não há documentação detalhada sobre publicação.
+- Os arquivos `.cdr` em `resources/` dependem de ferramenta compatível para edição.
 
-Abra `index.html` diretamente no navegador.
+## Pendências
 
-Opcionalmente, use um servidor local:
-
-```bash
-python -m http.server 8000
-```
-
-Depois acesse [http://localhost:8000](http://localhost:8000).
-
-## Estrutura do projeto
-
-```text
-project7c0website/
-|-- css/
-|   `-- style.css
-|-- img/             # Imagens e favicon
-|-- js/
-|   `-- scripts.js
-|-- resources/       # Arquivos gráficos editáveis
-|-- about.html
-|-- index.html
-|-- source.html
-|-- team.html
-`-- README.md
-```
-
-## Estado atual
-
-O site está estruturado como front-end estático. Há conteúdo demonstrativo em algumas páginas, incluindo blocos `Lorem ipsum`, e formulários que apontam para `process.php` e `getaquote.php`; esses arquivos não fazem parte do repositório.
-
-Também há pontos de marcação HTML que devem ser revisados antes de publicação, especialmente formulários em `source.html` e fechamento de link em `team.html`.
-
-## Próximos passos sugeridos
-
-- Substituir textos demonstrativos por conteúdo final;
-- implementar ou remover os formulários sem back-end;
-- validar a marcação HTML das quatro páginas;
-- revisar acessibilidade de imagens e navegação;
-- otimizar imagens para publicação;
-- publicar uma demonstração com GitHub Pages.
+- Substituir textos demonstrativos por conteúdo final.
+- Implementar ou remover formulários sem backend.
+- Validar a marcação HTML das quatro páginas.
+- Validar responsividade.
+- Revisar acessibilidade.
+- Otimizar imagens para publicação.
+- Documentar objetivo e contexto do projeto 7C0.
+- Avaliar publicação via GitHub Pages.
 
 ## Licença
 
-Este projeto está licenciado sob a GNU General Public License v3.0 (GPLv3). Consulte `LICENSE` para os termos completos.
+Este projeto está licenciado sob a GNU General Public License v3.0. Consulte `LICENSE`.
