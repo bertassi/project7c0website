@@ -1,106 +1,56 @@
 # Project 7C0 Website
 
-Site estático em HTML, CSS e JavaScript para o projeto **7C0**, com páginas institucionais, imagens locais e recursos gráficos preservados.
+Site estático em HTML, CSS e JavaScript para o projeto **7C0**, com páginas institucionais, imagens locais e recursos gráficos editáveis.
 
-## Status
+[Estado do trabalho e pendências](control/STATUS.md).
 
-Estado atual: **funcional como site estático**.
+## Como executar
 
-O projeto possui:
-
-- página inicial;
-- página “Sobre”;
-- página de equipe;
-- página de código-fonte ou recursos;
-- CSS e JavaScript locais;
-- imagens e arquivos gráficos de apoio;
-- licença GPLv3.
-
-Não há backend, build, testes automatizados ou dependências externas obrigatórias.
-
-O site ainda contém conteúdo demonstrativo e pontos de marcação HTML que precisam ser revisados antes de publicação.
-
-## Como Executar
-
-Abra diretamente o arquivo:
-
-```text
-index.html
-```
-
-Também é possível rodar um servidor estático na raiz do projeto:
+Abra [src/index.html](src/index.html) no navegador ou, na raiz do repositório, execute com Python 3:
 
 ```bash
-python -m http.server 8000
+python3 -m http.server 8000 --directory src
 ```
 
-Depois acesse:
+Acesse `http://localhost:8000/`. Configure qualquer servidor estático para servir `src/` como raiz pública.
 
-```text
-http://localhost:8000/
-```
+O site não usa backend, etapa de build ou dependências JavaScript externas. O JavaScript local exibe um aviso nos campos e botões da página de código-fonte.
 
 ## Estrutura
 
 ```text
 project7c0website/
-|-- index.html
-|-- about.html
-|-- team.html
-|-- source.html
-|-- css/
-|   `-- style.css
-|-- js/
-|   `-- scripts.js
-|-- img/
-|-- resources/
+|-- README.md
+|-- AGENTS.md
+|-- CLAUDE.md
 |-- LICENSE
-`-- README.md
+|-- control/
+|   `-- STATUS.md
+`-- src/
+    |-- index.html
+    |-- about.html
+    |-- team.html
+    |-- source.html
+    |-- css/style.css
+    |-- js/scripts.js
+    |-- img/
+    `-- resources/
 ```
-
-## Arquivos Principais
 
 | Arquivo | Função |
 | --- | --- |
-| `index.html` | Página inicial. |
-| `about.html` | Página sobre o projeto. |
-| `team.html` | Página da equipe. |
-| `source.html` | Página relacionada ao código-fonte ou recursos. |
-| `css/style.css` | Estilos do site. |
-| `js/scripts.js` | JavaScript local do site. |
-| `img/` | Imagens usadas na interface. |
-| `resources/` | Recursos gráficos originais preservados. |
+| [src/index.html](src/index.html) | Página inicial. |
+| [src/about.html](src/about.html) | Página sobre o projeto. |
+| [src/team.html](src/team.html) | Página da equipe. |
+| [src/source.html](src/source.html) | Página de código-fonte e contato. |
+| [src/css/style.css](src/css/style.css) | Estilos e regras para telas menores. |
+| [src/js/scripts.js](src/js/scripts.js) | Aviso de funcionalidade futura. |
+| [src/img/](src/img/) | Imagens e ícone usados na interface. |
+| [src/resources/](src/resources/) | Originais gráficos `.cdr`; a edição requer ferramenta compatível com esse formato. |
+| [control/STATUS.md](control/STATUS.md) | Tarefas, verificações e débitos técnicos. |
 
-## Tecnologias
-
-- HTML;
-- CSS3;
-- JavaScript;
-- imagens locais;
-- assets gráficos editáveis em `resources/`.
-
-## Limitações Conhecidas
-
-- O site é estático.
-- Há blocos `Lorem ipsum` em páginas do site.
-- Há formulários que apontam para `process.php` e `getaquote.php`, arquivos que não fazem parte do repositório.
-- Há marcação HTML a revisar em `source.html`, especialmente formulários.
-- Há fechamento de link a revisar em `team.html`.
-- Não há testes automatizados.
-- Não há documentação detalhada sobre publicação.
-- Os arquivos `.cdr` em `resources/` dependem de ferramenta compatível para edição.
-
-## Pendências
-
-- Substituir textos demonstrativos por conteúdo final.
-- Implementar ou remover formulários sem backend.
-- Validar a marcação HTML das quatro páginas.
-- Validar responsividade.
-- Revisar acessibilidade.
-- Otimizar imagens para publicação.
-- Documentar objetivo e contexto do projeto 7C0.
-- Avaliar publicação via GitHub Pages.
+`LICENSE` permanece na raiz para identificação da licença por ferramentas de hospedagem do repositório. As demais pastas seguem os papéis do padrão R8.
 
 ## Licença
 
-Este projeto está licenciado sob a GNU General Public License v3.0. Consulte `LICENSE`.
+GNU General Public License v3.0. Consulte [LICENSE](LICENSE).
