@@ -47,7 +47,7 @@ project7c0website/
 | [src/js/scripts.js](src/js/scripts.js) | Aviso de funcionalidade futura. |
 | [src/img/](src/img/) | Imagens e ícone usados na interface. |
 | [src/resources/](src/resources/) | Originais gráficos `.cdr`; a edição requer ferramenta compatível com esse formato. |
-| [control/STATUS.md](control/STATUS.md) | Tarefas, verificações e débitos técnicos. |
+| `control/STATUS.md` | Tarefas, verificações e débitos técnicos. |
 
 `LICENSE` permanece na raiz para identificação da licença por ferramentas de hospedagem do repositório. As demais pastas seguem os papéis do padrão R8.
 
