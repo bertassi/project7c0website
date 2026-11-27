@@ -1,55 +1,45 @@
 # Project 7C0 Website
 
-Site estático em HTML, CSS e JavaScript para o projeto **7C0**, com páginas institucionais, imagens locais e recursos gráficos editáveis.
+Este é o site do projeto **7C0**. É um site estático, feito só com HTML, CSS e JavaScript, com páginas institucionais, imagens locais e os arquivos gráficos originais para edição.
 
-[Estado do trabalho e pendências](control/STATUS.md).
+O estado do trabalho e as pendências ficam em [control/STATUS.md](control/STATUS.md).
 
 ## Como executar
 
-Abra [src/index.html](src/index.html) no navegador ou, na raiz do repositório, execute com Python 3:
+Você precisa de um navegador. Para servir o site por um servidor local, precisa também do Python 3.7 ou mais novo.
+
+O jeito mais rápido é abrir [src/index.html](src/index.html) direto no navegador. Se preferir um servidor local, rode este comando na raiz do repositório:
 
 ```bash
 python3 -m http.server 8000 --directory src
 ```
 
-Acesse `http://localhost:8000/`. Configure qualquer servidor estático para servir `src/` como raiz pública.
+Depois acesse `http://localhost:8000/`. Em outro servidor estático, basta apontar a raiz pública para `src/`.
 
-O site não usa backend, etapa de build ou dependências JavaScript externas. O JavaScript local exibe um aviso nos campos e botões da página de código-fonte.
+O site não tem backend, etapa de build nem dependências JavaScript externas.
 
-## Estrutura
+## O que há no site
 
-```text
-project7c0website/
-|-- README.md
-|-- AGENTS.md
-|-- CLAUDE.md
-|-- LICENSE
-|-- control/
-|   `-- STATUS.md
-`-- src/
-    |-- index.html
-    |-- about.html
-    |-- team.html
-    |-- source.html
-    |-- css/style.css
-    |-- js/scripts.js
-    |-- img/
-    `-- resources/
-```
+O site tem quatro páginas, todas em `src/`:
 
-| Arquivo | Função |
+| Arquivo | O que mostra |
 | --- | --- |
 | [src/index.html](src/index.html) | Página inicial. |
-| [src/about.html](src/about.html) | Página sobre o projeto. |
-| [src/team.html](src/team.html) | Página da equipe. |
-| [src/source.html](src/source.html) | Página de código-fonte e contato. |
-| [src/css/style.css](src/css/style.css) | Estilos e regras para telas menores. |
-| [src/js/scripts.js](src/js/scripts.js) | Aviso de funcionalidade futura. |
-| [src/img/](src/img/) | Imagens e ícone usados na interface. |
-| [src/resources/](src/resources/) | Originais gráficos `.cdr`; a edição requer ferramenta compatível com esse formato. |
-| `control/STATUS.md` | Tarefas, verificações e débitos técnicos. |
+| [src/about.html](src/about.html) | Sobre o projeto. |
+| [src/team.html](src/team.html) | A equipe. |
+| [src/source.html](src/source.html) | Como usar o código-fonte e um formulário de contato. |
 
-`LICENSE` permanece na raiz para identificação da licença por ferramentas de hospedagem do repositório. As demais pastas seguem os papéis do padrão R8.
+A página de código-fonte ainda está em construção. Suas três seções (APIs do Twitter, código Python e código no GitHub) dizem apenas "Em breve.". O formulário de contato também não funciona: o JavaScript local ([src/js/scripts.js](src/js/scripts.js)) mostra um aviso de funcionalidade futura ao clicar em qualquer campo ou botão, e o formulário não tem `action` (o envio, via `getaquote.php`, ainda não foi implementado).
+
+O resto de `src/` guarda os recursos de apoio:
+
+| Caminho | Função |
+| --- | --- |
+| [src/css/style.css](src/css/style.css) | Estilos e regras para telas menores. |
+| [src/img/](src/img/) | Imagens e ícone usados na interface. |
+| [src/resources/](src/resources/) | Originais gráficos `.cdr`. Para editá-los, você precisa de um programa que abra esse formato. |
+
+Na raiz, `control/` guarda o controle do projeto (tarefas, verificações e débitos técnicos), e `AGENTS.md` e `CLAUDE.md` trazem instruções para agentes de IA. O `LICENSE` fica na raiz para que as plataformas de hospedagem reconheçam a licença.
 
 ## Licença
 
