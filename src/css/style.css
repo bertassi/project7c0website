@@ -91,7 +91,7 @@ body{
 
 #showcase{
     min-height: 400px; /* Just set a minimun value because we want the site to be responsive. */
-    background: url('../img/eye.png') no-repeat 51% 40%; /* We move up the picture verticaly. */
+    background: url('../img/eye.png') no-repeat calc(50% + 4px) 40%; /* We move up the picture verticaly. The +4px puts the eye (not the image) in the exact center. */
     text-align: center;
     color: #ffffff;
 }
@@ -210,7 +210,7 @@ footer{
 
     #showcase{
         min-height: 400px; /* Just set a minimun value because we want the site to be responsive. */
-        background: url('../img/eye.png') no-repeat 50% 40%; /* We move up the picture verticaly. */
+        background: url('../img/eye.png') no-repeat calc(50% + 4px) 40%; /* We move up the picture verticaly. */
         text-align: center;
         color: #ffffff;
         width: 100%
@@ -232,14 +232,10 @@ footer{
     }    
 }
 
-
-
-
-
-
-
-
-
-
-
-
+@media(max-width: 508px){ /* The eye is 457px wide: on phones the image is scaled down so the whole eye fits. */
+    #showcase{
+        background-color: #ffffff; /* Same white as the image, so no gray strip shows above or below it. */
+        background-size: 472.7vw auto; /* Eye = 90% of the screen width. */
+        background-position: calc(50% + 0.79vw) 40%; /* Same eye-centering offset, scaled. */
+    }
+}
