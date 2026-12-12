@@ -4,6 +4,12 @@ Um site institucional de exemplo para o **Projeto 7C0**, baseado no [Acme Web De
 
 As páginas apresentam informações históricas sobre uma iniciativa real. Confira e atualize esse conteúdo antes de reutilizá-lo; os formulários apenas simulam uma interação.
 
+## Origem e colaboração
+
+O Projeto 7C0 foi idealizado por [Lucas Lago](https://github.com/lagolucas), seu principal mantenedor. Eduardo Bertassi colaborou no início da iniciativa, criando uma primeira versão do site, que foi modificada ao longo do tempo.
+
+O conteúdo apresentado neste repositório inclui informações mais recentes sobre o projeto. Ele não pretende reproduzir exatamente as informações ou o site como eram na época de sua concepção.
+
 O Projeto 7C0 reúne iniciativas de tecnologia aberta voltadas ao interesse público, à transparência e ao combate à desinformação. Uma de suas iniciativas arquivava publicações de políticos no Twitter e foi encerrada em janeiro de 2023. A página [Sobre](src/about.html) apresenta esse contexto; este repositório contém o site de exemplo, não o sistema de coleta de dados.
 
 ## O que há no site
