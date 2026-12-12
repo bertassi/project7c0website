@@ -1,5 +1,3 @@
 # Status
 
-## Verificações pendentes
-
-- Testar com um leitor de tela real (NVDA ou Narrador). Teclado, ordem do foco, nomes dos campos, títulos e áreas da página já foram conferidos em 12/12/2026 pela árvore de acessibilidade do Chrome (Playwright) — fonte: [páginas em src/](../src/).
+Não há tarefas ou verificações pendentes registradas. O teste manual com leitor de tela foi dispensado pelo usuário; axe-core nas quatro páginas não apresentou violações automáticas após os ajustes de contraste e região da newsletter — fonte: [páginas em src/](../src/).

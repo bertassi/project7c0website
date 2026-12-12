@@ -31,3 +31,4 @@ Do mais recente para o mais antigo. Novas entradas entram no topo da tabela. A c
 2026-12-12 | mudou: formulários demonstrativos, validação, descrições por página, navegação e ajustes responsivos | conferido: HTML, CSS, script, README e teste de contato no navegador | divergências: nenhuma
 2026-12-12 | mudou: PNGs otimizados sem alteração de pixels, contexto documentado e repositório escolhido para distribuição; teste com leitor de tela permanece pendente | conferido: dimensões e pixels PNG, README, HTML e STATUS | divergências: nenhuma
 2026-12-12 | mudou: JPEGs otimizados sem perda e T-003 concluída | conferido: dimensões e pixels dos três JPEGs antes e depois; README e STATUS | divergências: nenhuma
+2026-12-12 | mudou: identificada a região de newsletter e encerrada a verificação de acessibilidade conforme decisão do usuário; no 7C0, contraste ajustado | conferido: axe-core nas páginas, HTML e README sobre acessibilidade e formulários | divergências: nenhuma
