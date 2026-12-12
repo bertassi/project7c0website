@@ -6,7 +6,7 @@ As páginas apresentam informações históricas sobre uma iniciativa real. Conf
 
 ## Origem e colaboração
 
-O Projeto 7C0 foi idealizado por [Lucas Lago](https://github.com/lagolucas), seu principal mantenedor. Eduardo Bertassi colaborou no início da iniciativa, criando uma primeira versão do site, que foi modificada ao longo do tempo.
+O Projeto 7C0 foi idealizado por [Lucas Lago](https://github.com/lagolucas), seu principal mantenedor. Colaborei no início da iniciativa, criando uma primeira versão do site, que foi modificada ao longo do tempo.
 
 O conteúdo apresentado neste repositório inclui informações mais recentes sobre o projeto. Ele não pretende reproduzir exatamente as informações ou o site como eram na época de sua concepção.
 
