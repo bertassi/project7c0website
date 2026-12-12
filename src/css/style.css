@@ -2,6 +2,18 @@
 
 /* Global */
 
+/* Include padding in widths and make the keyboard shortcut visible on focus. */
+*, *::before, *::after { box-sizing: border-box; }
+.skip-link { position: absolute; top: -5rem; left: 1rem; background: white; color: black; padding: .5rem; z-index: 1; }
+.skip-link:focus { top: 1rem; }
+:focus-visible { outline: 3px solid #ffbf47; outline-offset: 3px; }
+
+/* Form labels remain visible and confirmation is announced by assistive technology. */
+.demo-form label { display: block; }
+.demo-form [role="status"]:empty { display: none; }
+.quote input, .quote textarea { display: block; margin-bottom: .75rem; font: inherit; }
+.button_1 { cursor: pointer; }
+
 .container{ /* As "container" is a class we use the dot before the word "container". */
     width: 80%; /* We're setting the width as a percentage in order to make the page responsive. */
     margin: auto; 
@@ -66,6 +78,10 @@ header nav{
     float: right;
     margin-top: 10px;
 }
+
+/* Wrapping navigation prevents the links from overflowing at intermediate widths. */
+header .container { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-bottom: 20px; }
+header nav ul { display: flex; flex-wrap: wrap; justify-content: center; }
 
 header .highlight, header .current a{
     color: #808080; /* #35424a */

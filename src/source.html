@@ -3,14 +3,16 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width">
-        <meta name="description" content="Website do Projeto 7C0."> 
+        <meta name="description" content="Saiba mais sobre as tecnologias e o código-fonte das iniciativas do Projeto 7C0.">
         <meta name="keywords" content="Projeto 7C0, monitoramento, políticos, atores públicos">
         <link rel="icon" type="image/x-icon" href="./img/eye.ico">
         <title>Projeto 7C0 | Código-Fonte</title>
         <link rel="stylesheet" href="./css/style.css">
-        <script src="./js/scripts.js"></script>
+        <!-- O script implementa as interações sem misturá-las ao HTML. -->
+        <script src="./js/scripts.js" defer></script>
     </head>
     <body>
+        <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
         <header>
             <div class="container">
                 <div id="branding">
@@ -20,13 +22,13 @@
                     <ul>
                         <li><a href="index.html">Home</a></li>
                         <li><a href="about.html">Sobre</a></li>
-                        <li><a href="team.html">Equipe</a></li> 
+                        <li><a href="team.html">Equipe</a></li>
                         <li class="current"><a href="source.html" aria-current="page">Código-Fonte</a></li>
                     </ul>
                 </nav>
             </div>
         </header>
-        <main id="main">
+        <main id="conteudo" class="main-content">
             <div class="container">
                 <div id="main-col">
                     <h1 class="page-title">Como Utilizar o Código-Fonte?</h1>
@@ -43,41 +45,31 @@
                             <h2>Código-Fonte no GitHub</h2>
                             <p>O código deste site e de todas as iniciativas está em <a href="https://github.com/projeto7c0">github.com/projeto7c0</a>, junto com a lista de políticos usada pelo projeto.</p>
                             </li>
-                    </ul>                    
+                    </ul>
                 </div>
                 <aside id="sidebar">
                     <div class="dark">
                         <h2>Entre em Contato Conosco</h2>
-                            <form class="quote" onsubmit="return false;"> <!-- Adicionar action="getaquote.php" quando o envio estiver implementado -->
-                                <div>
-                                    <label for="nome">Nome</label><br>
-                                    <input type="text" id="nome" onclick="myAlert()" placeholder="Digite seu nome..." >
-                                </div>
-                                <div>
-                                    <label for="email">E-mail</label><br>
-                                    <input type="email" id="email" onclick="myAlert()" placeholder="Digite seu e-mail...">
-                                </div>
-                                <div>
-                                    <label for="mensagem">Mensagem</label><br>
-                                    <textarea id="mensagem" onclick="myAlert()" placeholder="Digite sua mensagem..."></textarea>
-                                </div>
-                                    <button class="button_1" type="submit" onclick="myAlert()">Enviar</button>
-                            </form>                               
+                            <!-- O formulário valida os campos e simula o envio no navegador. -->
+<form class="quote demo-form" data-message="Mensagem simulada com sucesso. Nenhum dado foi enviado.">
+<p>Formulário de demonstração: nenhum dado é enviado.</p>
+<label for="nome">Nome</label><input type="text" id="nome" name="nome" autocomplete="name" required>
+<label for="email">E-mail (ex.: nome@exemplo.com)</label><input type="email" id="email" name="email" autocomplete="email" pattern="[^@\s]+@[^@.\s]+(\.[^@.\s]+)+" required>
+<label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+<button class="button_1" type="submit" disabled>Enviar</button><p role="status" aria-live="polite"></p></form>
                     </div>
-                </aside>                
+                </aside>
             </div>
         </main>
         <section id="newsletter">
             <div class="container">
                 <h2>Receba Nossa Newsletter</h2>
-                <!--
-                    <form action="process.php">                
-                -->
-                <form onsubmit="return false;"> <!-- Trocar essa tag pela tag acima quando estiver implementada -->   
-                
-                        <input type="email" aria-label="E-mail" onclick="myAlert()" placeholder="Digite seu e-mail...">
-                        <button class="button_1" type="submit" onclick="myAlert()">Inscreva-se</button>                
-                </form>
+                <!-- Esta inscrição apenas demonstra a interface e não envia dados. -->
+<form class="demo-form" data-message="Inscrição simulada com sucesso. Nenhum dado foi enviado.">
+<label for="newsletter-email">E-mail (ex.: nome@exemplo.com)</label>
+<input id="newsletter-email" type="email" name="email" autocomplete="email" pattern="[^@\s]+@[^@.\s]+(\.[^@.\s]+)+" required>
+<button type="submit" class="button_1" disabled>Inscreva-se</button>
+<p>Formulário de demonstração: nenhum dado é enviado.</p><p role="status" aria-live="polite"></p></form>
             </div>
         </section>
         <footer>
@@ -85,10 +77,3 @@
         </footer>
     </body>
 </html>
-
-<!-- Browser Sync -->
-<!-- 
-    You can sync this code using VSCode Browser Sync by typing "Server mode in browser" and then
-    chosing the following files to be sync "*.html|./css/*.css".
--->
-

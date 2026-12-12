@@ -3,14 +3,16 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width">
-        <meta name="description" content="Website do Projeto 7C0."> 
+        <meta name="description" content="Conheça o Projeto 7C0 e suas iniciativas de tecnologia aberta para o interesse público.">
         <meta name="keywords" content="Projeto 7C0, monitoramento, políticos, atores públicos">
         <link rel="icon" type="image/x-icon" href="./img/eye.ico">
         <title>Projeto 7C0 | Home</title>
         <link rel="stylesheet" href="./css/style.css">
-        <script src="./js/scripts.js"></script>
+        <!-- O script implementa as interações sem misturá-las ao HTML. -->
+        <script src="./js/scripts.js" defer></script>
     </head>
     <body>
+        <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
         <header>
             <div class="container">
                 <div id="branding">
@@ -20,15 +22,15 @@
                     <ul>
                         <li class="current"><a href="index.html" aria-current="page">Home</a></li>
                         <li><a href="about.html">Sobre</a></li>
-                        <li><a href="team.html">Equipe</a></li> 
+                        <li><a href="team.html">Equipe</a></li>
                         <li><a href="source.html">Código-Fonte</a></li>
                     </ul>
                 </nav>
             </div>
         </header>
-        <main>
+        <main id="conteudo">
         <div id="showcase">
-            <div class="container">                
+            <div class="container">
                 <!-- <h1>Header1</h1> --> <!-- Textos não necessários... é para evitar sobrescrever a imagem principal -->
                 <!-- <p>Um texto qualquer</p> -->
             </div>
@@ -56,20 +58,16 @@
         <section id="newsletter">
             <div class="container">
                 <h2>Receba Nossa Newsletter</h2>
-                <form onsubmit="myAlert(); return false;">
-                    <input type="email" aria-label="E-mail" placeholder="Digite seu e-mail...">
-                    <button type="submit" class="button_1">Inscreva-se</button>                </form>
+                <!-- Esta inscrição apenas demonstra a interface e não envia dados. -->
+<form class="demo-form" data-message="Inscrição simulada com sucesso. Nenhum dado foi enviado.">
+<label for="newsletter-email">E-mail (ex.: nome@exemplo.com)</label>
+<input id="newsletter-email" type="email" name="email" autocomplete="email" pattern="[^@\s]+@[^@.\s]+(\.[^@.\s]+)+" required>
+<button type="submit" class="button_1" disabled>Inscreva-se</button>
+<p>Formulário de demonstração: nenhum dado é enviado.</p><p role="status" aria-live="polite"></p></form>
             </div>
-        </section>        
+        </section>
         <footer>
             <p>Projeto 7C0, Copyright &copy; 2019</p>
         </footer>
     </body>
 </html>
-
-<!-- Browser Sync -->
-<!-- 
-    You can sync this code using VSCode Browser Sync by typing "Server mode in browser" and then
-    chosing the following files to be sync "*.html|./css/*.css".
--->
-

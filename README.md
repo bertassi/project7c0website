@@ -1,8 +1,20 @@
 # Project 7C0 Website
 
-Este é o site do projeto **7C0**. É um site estático, feito só com HTML, CSS e JavaScript, com páginas institucionais, imagens locais e os arquivos gráficos originais para edição.
+Este é um site de exemplo para o projeto **7C0**, baseado no [Acme Web Design](https://github.com/bertassi/acmewebsite). É um site estático, feito com HTML, CSS e JavaScript, com páginas institucionais, imagens locais e arquivos gráficos originais para edição.
+
+O HTML organiza o conteúdo, o CSS controla a apresentação e o JavaScript cuida das interações demonstrativas. O layout se adapta a telas menores, e os arquivos incluem comentários sobre suas principais partes.
 
 O estado do trabalho e as pendências ficam em [control/STATUS.md](control/STATUS.md).
+
+## Veja o site
+
+**Computador**
+
+![Página inicial do Projeto 7C0 em uma tela de computador](src/img/screenshots/desktop.png)
+
+**Celular**
+
+<img src="src/img/screenshots/celular.png" alt="Página inicial do Projeto 7C0 em uma tela de celular" width="300">
 
 ## Como executar
 
@@ -29,7 +41,9 @@ O site tem quatro páginas, todas em `src/`:
 | [src/team.html](src/team.html) | A equipe. |
 | [src/source.html](src/source.html) | Como usar o código-fonte e um formulário de contato. |
 
-A página de código-fonte descreve as três partes técnicas do projeto: as APIs do Twitter, o código Python e o código no GitHub. O formulário de contato não funciona: o JavaScript local ([src/js/scripts.js](src/js/scripts.js)) mostra um aviso de funcionalidade futura ao clicar em qualquer campo ou botão, e o formulário não tem `action` (o envio, via `getaquote.php`, ainda não foi implementado).
+A página de código-fonte descreve as três partes técnicas do projeto: as APIs do Twitter, o código Python e o código no GitHub. Os formulários de newsletter e de contato são demonstrações: validam os campos e mostram uma confirmação local, sem enviar ou armazenar dados. Os e-mails devem ter um domínio com ponto, como `nome@exemplo.com`; a validação não confirma que o endereço existe. Sem JavaScript, os botões permanecem desabilitados.
+
+Para estudar ou adaptar o site, comece pelo HTML de uma página, experimente os estilos em `src/css/style.css` e consulte `src/js/scripts.js` para entender a simulação. Se precisar de envios reais, implemente uma integração apropriada e revise a validação no servidor.
 
 O resto de `src/` guarda os recursos de apoio:
 
