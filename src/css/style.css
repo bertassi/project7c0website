@@ -91,7 +91,7 @@ body{
 
 #showcase{
     min-height: 400px; /* Just set a minimun value because we want the site to be responsive. */
-    background: url('../img/eye.png') no-repeat calc(50% + 4px) 40%; /* We move up the picture verticaly. The +4px puts the eye (not the image) in the exact center. */
+    background: #ffffff url('../img/eye.png') no-repeat calc(50% + 4px) 40%; /* We move up the picture verticaly. The +4px puts the eye (not the image) in the exact center. White fills the sides on screens wider than the 2400px image. */
     text-align: center;
     color: #ffffff;
 }
@@ -141,7 +141,7 @@ body{
     text-align: center;
     width: 33.33%; /* Again, to be responsivem we set a percentage value. Three boxes fill the whole row. */ 
     padding: 25px;
-    box-sizing: border-box; /* Padding stays inside the 30% so the three boxes fit side by side. */
+    box-sizing: border-box; /* Padding stays inside the 33.33% so the three boxes fit side by side. */
 }
 
 #boxes img{
@@ -210,7 +210,7 @@ footer{
 
     #showcase{
         min-height: 400px; /* Just set a minimun value because we want the site to be responsive. */
-        background: url('../img/eye.png') no-repeat calc(50% + 4px) 40%; /* We move up the picture verticaly. */
+        background: #ffffff url('../img/eye.png') no-repeat calc(50% + 4px) 40%; /* We move up the picture verticaly. */
         text-align: center;
         color: #ffffff;
         width: 100%

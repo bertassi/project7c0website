@@ -36,7 +36,7 @@ O resto de `src/` guarda os recursos de apoio:
 | Caminho | Função |
 | --- | --- |
 | [src/css/style.css](src/css/style.css) | Estilos e regras para telas menores. |
-| [src/img/](src/img/) | Imagens e ícone usados na interface. |
+| [src/img/](src/img/) | Imagens e ícone da interface. `0.png`, `7.png`, `c.png`, `binary.png` e `eye_400x400.png` ficaram de 2019 e não são usadas pelas páginas. |
 | [src/resources/](src/resources/) | Originais gráficos `.cdr`. Para editá-los, você precisa de um programa que abra esse formato. |
 
 Na raiz, `control/` guarda o controle do projeto (tarefas, verificações e débitos técnicos), e `AGENTS.md` e `CLAUDE.md` trazem instruções para agentes de IA. O `LICENSE` fica na raiz para que as plataformas de hospedagem reconheçam a licença.
