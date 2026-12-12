@@ -10,6 +10,7 @@
 
 /* Form labels remain visible and confirmation is announced by assistive technology. */
 .demo-form label { display: block; }
+.demo-form label { overflow-wrap: anywhere; }
 .demo-form [role="status"]:empty { display: none; }
 .quote input, .quote textarea { display: block; margin-bottom: .75rem; font: inherit; }
 .button_1 { cursor: pointer; }
@@ -215,7 +216,7 @@ footer{
 
 /* Media Queries */ /* Code to make the page adapt dependin on the device screen. */
 
-@media(max-width: 768px){ 
+@media(max-width: 1024px){
     header #branding,
     header nav, 
     header nav li, 

@@ -29,3 +29,5 @@ Do mais recente para o mais antigo. Novas entradas entram no topo da tabela. A c
 | 2019-01-07 | 44e4559 | Primeira versão do site: index, about, team e source .html, css/style.css, imagens e resources/eye.cdr (13 arquivos) | reconstruído do git em 2026-12-11 (lista de arquivos) | não registrado |
 | 2019-01-07 | 5854e9a | README.md inicial (2 linhas) | reconstruído do git em 2026-12-11 | não registrado |
 2026-12-12 | mudou: formulários demonstrativos, validação, descrições por página, navegação e ajustes responsivos | conferido: HTML, CSS, script, README e teste de contato no navegador | divergências: nenhuma
+2026-12-12 | mudou: PNGs otimizados sem alteração de pixels, contexto documentado e repositório escolhido para distribuição; teste com leitor de tela permanece pendente | conferido: dimensões e pixels PNG, README, HTML e STATUS | divergências: nenhuma
+2026-12-12 | mudou: JPEGs otimizados sem perda e T-003 concluída | conferido: dimensões e pixels dos três JPEGs antes e depois; README e STATUS | divergências: nenhuma

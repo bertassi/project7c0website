@@ -4,6 +4,8 @@ Um site institucional de exemplo para o **Projeto 7C0**, baseado no [Acme Web De
 
 As páginas apresentam informações históricas sobre uma iniciativa real. Confira e atualize esse conteúdo antes de reutilizá-lo; os formulários apenas simulam uma interação.
 
+O Projeto 7C0 reúne iniciativas de tecnologia aberta voltadas ao interesse público, à transparência e ao combate à desinformação. Uma de suas iniciativas arquivava publicações de políticos no Twitter e foi encerrada em janeiro de 2023. A página [Sobre](src/about.html) apresenta esse contexto; este repositório contém o site de exemplo, não o sistema de coleta de dados.
+
 ## O que há no site
 
 | Página | Conteúdo |
@@ -38,6 +40,8 @@ python -m http.server 8000 --directory src
 ```
 
 Acesse [http://localhost:8000/](http://localhost:8000/). Para encerrar o servidor, pressione `Ctrl+C` no terminal. Em outro servidor estático, configure `src/` como diretório público.
+
+O repositório público é a forma escolhida para disponibilizar este exemplo; não há publicação do site no GitHub Pages configurada como parte do projeto.
 
 ## Como funcionam os formulários
 

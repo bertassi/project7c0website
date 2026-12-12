@@ -25,7 +25,7 @@ Descoberta, rastreamento e indexação são etapas diferentes; a presença de um
 | Idioma | `<html lang="pt-BR">` | Identifica o idioma para navegadores e tecnologias assistivas. |
 | Conteúdo e títulos visíveis | `<main>`, `<h1>`, `<h2>` e texto nas páginas | Organizam o assunto para visitantes e ajudam a interpretar o conteúdo. |
 | Links internos | `<nav>` e links em `src/*.html` | Permitem navegar e ajudam na descoberta das páginas. |
-| Imagens decorativas | `alt=""` nos ícones de `src/index.html` | Evita repetir para leitores de tela informação já presente no texto. |
+| Imagens decorativas | `alt=""` nas imagens de `src/index.html` | Evita repetir para leitores de tela informação já presente no texto. |
 | Responsividade | `src/css/style.css` e `<meta name="viewport">` | Adapta a apresentação a telas diferentes. |
 
 Esses elementos têm também funções de usabilidade e acessibilidade. O idioma declarado não determina sozinho o idioma que um buscador atribui à página. Este site apresenta conteúdo histórico sobre uma iniciativa real; confira e atualize as informações antes de reutilizá-las.
