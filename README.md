@@ -4,6 +4,8 @@ Este é um site de exemplo para o projeto **7C0**, baseado no [Acme Web Design](
 
 O HTML organiza o conteúdo, o CSS controla a apresentação e o JavaScript cuida das interações demonstrativas. O layout se adapta a telas menores, e os arquivos incluem comentários sobre suas principais partes.
 
+O [guia de SEO](docs/SEO.md) explica os recursos existentes, com diagramas e sugestões para adaptar e publicar o site.
+
 O estado do trabalho e as pendências ficam em [control/STATUS.md](control/STATUS.md).
 
 ## Como executar
@@ -44,6 +46,8 @@ O resto de `src/` guarda os recursos de apoio:
 | [src/resources/](src/resources/) | Originais gráficos `.cdr`. Para editá-los, você precisa de um programa que abra esse formato. |
 
 Na raiz, `control/` guarda o controle do projeto (tarefas, verificações e débitos técnicos), e `AGENTS.md` e `CLAUDE.md` trazem instruções para agentes de IA. O `LICENSE` fica na raiz para que as plataformas de hospedagem reconheçam a licença.
+
+O diretório `docs/` reúne a documentação complementar, incluindo o guia de SEO.
 
 ## Licença
 
