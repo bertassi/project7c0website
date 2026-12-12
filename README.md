@@ -1,54 +1,84 @@
 # Project 7C0 Website
 
-Este é um site de exemplo para o projeto **7C0**, baseado no [Acme Web Design](https://github.com/bertassi/acmewebsite). É um site estático, feito com HTML, CSS e JavaScript, com páginas institucionais, imagens locais e arquivos gráficos originais para edição.
+Um site institucional de exemplo para o **Projeto 7C0**, baseado no [Acme Web Design](https://github.com/bertassi/acmewebsite). O projeto demonstra como estruturar e estilizar um site responsivo simples e serve como ponto de partida para estudos e novos projetos.
 
-O HTML organiza o conteúdo, o CSS controla a apresentação e o JavaScript cuida das interações demonstrativas. O layout se adapta a telas menores, e os arquivos incluem comentários sobre suas principais partes.
-
-O [guia de SEO](docs/SEO.md) explica os recursos existentes, com diagramas e sugestões para adaptar e publicar o site.
-
-O estado do trabalho e as pendências ficam em [control/STATUS.md](control/STATUS.md).
-
-## Como executar
-
-Você precisa de um navegador. Para servir o site por um servidor local, precisa também do Python 3.7 ou mais novo.
-
-O jeito mais rápido é abrir [src/index.html](src/index.html) direto no navegador. Se preferir um servidor local, rode este comando na raiz do repositório:
-
-```bash
-python3 -m http.server 8000 --directory src
-```
-
-Depois acesse `http://localhost:8000/`. Em outro servidor estático, basta apontar a raiz pública para `src/`.
-
-O site não tem backend, etapa de build nem dependências JavaScript externas.
+As páginas apresentam informações históricas sobre uma iniciativa real. Confira e atualize esse conteúdo antes de reutilizá-lo; os formulários apenas simulam uma interação.
 
 ## O que há no site
 
-O site tem quatro páginas, todas em `src/`:
-
-| Arquivo | O que mostra |
+| Página | Conteúdo |
 | --- | --- |
-| [src/index.html](src/index.html) | Página inicial. |
-| [src/about.html](src/about.html) | Sobre o projeto. |
-| [src/team.html](src/team.html) | A equipe. |
-| [src/source.html](src/source.html) | Como usar o código-fonte e um formulário de contato. |
+| [Home](src/index.html) | Apresentação do projeto e de suas iniciativas. |
+| [Sobre](src/about.html) | Contexto e objetivos do Projeto 7C0. |
+| [Equipe](src/team.html) | Pessoas e colaborações do projeto. |
+| [Código-Fonte](src/source.html) | Informações históricas sobre as tecnologias usadas e formulário de contato. |
 
-A página de código-fonte descreve as três partes técnicas do projeto: as APIs do Twitter, o código Python e o código no GitHub. Os formulários de newsletter e de contato são demonstrações: validam os campos e mostram uma confirmação local, sem enviar ou armazenar dados. Os e-mails devem ter um domínio com ponto, como `nome@exemplo.com`; a validação não confirma que o endereço existe. Sem JavaScript, os botões permanecem desabilitados.
+As quatro páginas incluem um formulário de newsletter. O layout se adapta a diferentes tamanhos de tela e oferece recursos básicos de acessibilidade, como navegação por teclado, link para pular ao conteúdo e identificação dos campos.
 
-Para estudar ou adaptar o site, comece pelo HTML de uma página, experimente os estilos em `src/css/style.css` e consulte `src/js/scripts.js` para entender a simulação. Se precisar de envios reais, implemente uma integração apropriada e revise a validação no servidor.
+## Tecnologias
 
-O resto de `src/` guarda os recursos de apoio:
+O site usa recursos disponíveis no navegador, sem frameworks, dependências ou etapa de compilação:
 
-| Caminho | Função |
-| --- | --- |
-| [src/css/style.css](src/css/style.css) | Estilos e regras para telas menores. |
-| [src/img/](src/img/) | Imagens e ícone da interface. `0.png`, `7.png`, `c.png`, `binary.png` e `eye_400x400.png` ficaram de 2019 e não são usadas pelas páginas. |
-| [src/resources/](src/resources/) | Originais gráficos `.cdr`. Para editá-los, você precisa de um programa que abra esse formato. |
+| Camada | Responsabilidade | Arquivos |
+| --- | --- | --- |
+| HTML | Conteúdo, estrutura, links e formulários. | [Páginas em `src/`](src/) |
+| CSS | Cores, tipografia, espaçamento e layout responsivo. | [style.css](src/css/style.css) |
+| JavaScript | Simulação do envio dos formulários. | [scripts.js](src/js/scripts.js) |
 
-Na raiz, `control/` guarda o controle do projeto (tarefas, verificações e débitos técnicos), e `AGENTS.md` e `CLAUDE.md` trazem instruções para agentes de IA. O `LICENSE` fica na raiz para que as plataformas de hospedagem reconheçam a licença.
+Os comentários no código explicam as principais seções e escolhas. A separação entre as camadas facilita experimentar alterações na apresentação sem misturar estilos à estrutura das páginas.
 
-O diretório `docs/` reúne a documentação complementar, incluindo o guia de SEO.
+## Como executar
 
-## Licença
+Baixe ou clone o repositório e abra [src/index.html](src/index.html) no navegador. Nenhuma instalação de dependências é necessária.
 
-GNU General Public License v3.0. Consulte [LICENSE](LICENSE).
+Se preferir um servidor local e tiver o Python 3 instalado, abra um terminal na raiz do projeto e execute:
+
+```sh
+python -m http.server 8000 --directory src
+```
+
+Acesse [http://localhost:8000/](http://localhost:8000/). Para encerrar o servidor, pressione `Ctrl+C` no terminal. Em outro servidor estático, configure `src/` como diretório público.
+
+## Como funcionam os formulários
+
+Os formulários de newsletter e contato são demonstrações, sem backend ou integração com serviços externos. O navegador valida os campos e o JavaScript mostra uma confirmação simulada. **Nenhuma informação é enviada ou armazenada.**
+
+Os e-mails devem ter uma parte antes do `@` e um domínio com ponto, como `nome@exemplo.com`. Essa validação confere o formato, mas não verifica se o endereço existe. Sem JavaScript, os botões permanecem desabilitados.
+
+## Como estudar e adaptar
+
+1. Comece por [src/index.html](src/index.html) para conhecer a estrutura da página e sua ligação com o CSS e o JavaScript.
+2. Experimente mudar cores, espaçamentos ou o layout em [style.css](src/css/style.css) e observe o resultado em diferentes larguras de tela.
+3. Compare as páginas para entender como compartilham navegação, rodapé e estilos.
+4. Para criar seu próprio site, revise o conteúdo e substitua o que não se aplicar. Se precisar de formulários reais, implemente uma solução de envio apropriada e valide os dados no servidor.
+
+O diretório [src/resources/](src/resources/) contém os arquivos gráficos originais em formato `.cdr`; sua edição exige um programa compatível. Algumas imagens antigas em [src/img/](src/img/) não são utilizadas pelas páginas atuais.
+
+## Documentação
+
+Em [docs/](docs/), o [guia de SEO](docs/SEO.md) apresenta os recursos existentes, diagramas verticais e orientações para adaptar o conteúdo e publicar um site.
+
+## Estrutura do projeto
+
+```text
+project7c0website/
+├── src/
+│   ├── index.html       Página inicial
+│   ├── about.html       Sobre o projeto
+│   ├── team.html        Equipe
+│   ├── source.html      Código-fonte e formulário de contato
+│   ├── css/style.css    Estilos e regras responsivas
+│   ├── js/scripts.js    Simulação dos formulários
+│   ├── img/             Imagens e ícone locais
+│   └── resources/       Arquivos gráficos originais em .cdr
+├── docs/                Documentação complementar
+├── control/             Estado e histórico do projeto
+├── AGENTS.md            Instruções para agentes
+├── CLAUDE.md            Referência às instruções para agentes
+├── LICENSE              Texto da licença
+└── README.md            Apresentação e instruções
+```
+
+## Estado e licença
+
+O estado e as verificações pendentes estão em [control/STATUS.md](control/STATUS.md). O código é distribuído sob a GNU General Public License v3.0; consulte [LICENSE](LICENSE) antes de reutilizá-lo.
