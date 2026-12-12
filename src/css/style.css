@@ -139,7 +139,7 @@ body{
 #boxes .box {
     float: left;
     text-align: center;
-    width: 30%; /* Again, to be responsivem we set a percentage value. */ 
+    width: 33.33%; /* Again, to be responsivem we set a percentage value. Three boxes fill the whole row. */ 
     padding: 25px;
     box-sizing: border-box; /* Padding stays inside the 30% so the three boxes fit side by side. */
 }
