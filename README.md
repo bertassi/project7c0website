@@ -6,16 +6,6 @@ O HTML organiza o conteúdo, o CSS controla a apresentação e o JavaScript cuid
 
 O estado do trabalho e as pendências ficam em [control/STATUS.md](control/STATUS.md).
 
-## Veja o site
-
-**Computador**
-
-![Página inicial do Projeto 7C0 em uma tela de computador](src/img/screenshots/desktop.png)
-
-**Celular**
-
-<img src="src/img/screenshots/celular.png" alt="Página inicial do Projeto 7C0 em uma tela de celular" width="300">
-
 ## Como executar
 
 Você precisa de um navegador. Para servir o site por um servidor local, precisa também do Python 3.7 ou mais novo.
