@@ -1,6 +1,6 @@
 # Project 7C0 Website
 
-Um site institucional de exemplo para o **Projeto 7C0**, baseado no [Acme Web Design](https://github.com/bertassi/acmewebsite). O projeto demonstra como estruturar e estilizar um site responsivo simples e serve como ponto de partida para estudos e novos projetos.
+Um site institucional de exemplo para o **[Projeto 7C0](https://projeto7c0.com.br/)**, baseado no [Acme Web Design](https://github.com/bertassi/acmewebsite). O projeto demonstra como estruturar e estilizar um site responsivo simples e serve como ponto de partida para estudos e novos projetos.
 
 As páginas apresentam informações históricas sobre uma iniciativa real. Confira e atualize esse conteúdo antes de reutilizá-lo; os formulários apenas simulam uma interação.
 
