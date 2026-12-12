@@ -13,7 +13,7 @@
 ## Verificações pendentes
 
 - Validar a marcação HTML das quatro páginas; a checagem estática parcial não substitui validação completa — fonte: README em ea7d8eb, Pendências; [páginas em src/](../src/).
-- Validar responsividade em diferentes tamanhos de tela. Já medido em 11/12/2026 (Chrome headless, sem aparelho real): Home a 375, 1024 e 1280 px; Código-Fonte a 375 px; Sobre e Equipe a 375, 768, 1024 e 1280 px, sem corte nem rolagem horizontal. Falta: Código-Fonte a 768, 1024 e 1280 px, Home a 768 px, telas de 1920 px ou mais e aparelho real — fonte: [style.css, seção Media Queries](../src/css/style.css).
+- Validar responsividade em diferentes tamanhos de tela. Já medido em 11/12/2026 (Chrome headless, sem aparelho real): Home a 375, 1024 e 1280 px; Código-Fonte, Sobre e Equipe a 375, 768, 1024 e 1280 px, sem corte nem rolagem horizontal; área do olho da Home em 10 larguras de 320 a 1920 px. Falta: Home inteira a 768 px, páginas internas a 1920 px, telas de 1920 px ou mais e aparelho real — fonte: [style.css, seção Media Queries](../src/css/style.css).
 - Revisar acessibilidade, incluindo navegação por teclado e uso com leitor de tela — fonte: README em ea7d8eb, Pendências; [páginas em src/](../src/).
 
 ## Débitos técnicos
