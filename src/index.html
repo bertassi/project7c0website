@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width">
@@ -8,12 +8,13 @@
         <link rel="icon" type="image/x-icon" href="./img/eye.ico"/>
         <title>Projeto 7C0 | Home</title>
         <link rel="stylesheet" href="./css/style.css">
+        <script type="text/javascript" src="./js/scripts.js"></script>
     </head>
     <body>
         <header>
             <div class="container">
                 <div id="branding">
-                    <h1><spam class="highlight">Projeto</spam> 7C0</h1>
+                    <h1><span class="highlight">Projeto</span> 7C0</h1>
                 </div>
                 <nav>
                     <ul>
@@ -34,17 +35,17 @@
         <section id="boxes">
             <div class="container">
                 <div class="box">
-                    <img src="./img/about.jpg">
+                    <img src="./img/about.jpg" alt="O que é o projeto?">
                     <h3>O que é o projeto?</h3>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus luctus dictum nisl, vitae accumsan velit tempor a.</p>
                 </div>
                 <div class="box">
-                    <img src="./img/team.jpg">
+                    <img src="./img/team.jpg" alt="Quem somos?">
                     <h3>Quem somos?</h3>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus luctus dictum nisl, vitae accumsan velit tempor a.</p>
                 </div>
                 <div class="box">
-                    <img src="./img/source.jpg">
+                    <img src="./img/source.jpg" alt="Acesso ao Código-Fonte">
                     <h3>Acesso ao Código-Fonte</h3>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus luctus dictum nisl, vitae accumsan velit tempor a.</p>
                 </div>
@@ -53,7 +54,7 @@
         <section id="newsletter">
             <div class="container">
                 <h1>Receba Nossa Newsletter</h1>
-                <form action="process.php">
+                <form onsubmit="myAlert(); return false;">
                     <input type="email" placeholder="Digite seu e-mail...">
                     <button type="submit" class="button_1">Inscreva-se</button>                </form>
             </div>

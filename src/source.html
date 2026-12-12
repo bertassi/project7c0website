@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width">
@@ -14,7 +14,7 @@
         <header>
             <div class="container">
                 <div id="branding">
-                    <h1><spam class="highlight">Projeto</spam> 7C0</h1>
+                    <h1><span class="highlight">Projeto</span> 7C0</h1>
                 </div>
                 <nav>
                     <ul>
@@ -48,18 +48,18 @@
                 <aside id="sidebar">
                     <div class="dark">
                         <h3>Entre em Contato Conosco</h3>
-                            <form class="quote"> <!-- Adicionar action="getaquote.php" quando o envio estiver implementado -->
+                            <form class="quote" onsubmit="return false;"> <!-- Adicionar action="getaquote.php" quando o envio estiver implementado -->
                                 <div>
-                                    <label>Nome</label><br>
-                                    <input type="text" onclick="myAlert()" placeholder="Digite seu nome..." >
+                                    <label for="nome">Nome</label><br>
+                                    <input type="text" id="nome" onclick="myAlert()" placeholder="Digite seu nome..." >
                                 </div>
                                 <div>
-                                    <label>E-mail</label><br>
-                                    <input type="email" onclick="myAlert()" placeholder="Digite seu e-mail...">
+                                    <label for="email">E-mail</label><br>
+                                    <input type="email" id="email" onclick="myAlert()" placeholder="Digite seu e-mail...">
                                 </div>
                                 <div>
-                                    <label>Mensagem</label><br>
-                                    <textarea onclick="myAlert()" placeholder="Digite sua mensagem..."></textarea>
+                                    <label for="mensagem">Mensagem</label><br>
+                                    <textarea id="mensagem" onclick="myAlert()" placeholder="Digite sua mensagem..."></textarea>
                                 </div>
                                     <button class="button_1" type="submit" onclick="myAlert()">Enviar</button>
                             </form>                               
@@ -73,7 +73,7 @@
                 <!--
                     <form action="process.php">                
                 -->
-                <form> <!-- Trocar essa tag pela tag acima quando estiver implementada -->   
+                <form onsubmit="return false;"> <!-- Trocar essa tag pela tag acima quando estiver implementada -->   
                 
                         <input type="email" onclick="myAlert()" placeholder="Digite seu e-mail...">
                         <button class="button_1" type="submit" onclick="myAlert()">Inscreva-se</button>                

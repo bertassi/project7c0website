@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width">
@@ -8,12 +8,13 @@
         <link rel="icon" type="image/x-icon" href="./img/eye.ico"/>
         <title>Projeto 7C0 | Equipe</title>
         <link rel="stylesheet" href="./css/style.css">
+        <script type="text/javascript" src="./js/scripts.js"></script>
     </head>
     <body>
         <header>
             <div class="container">
                 <div id="branding">
-                    <h1><spam class="highlight">Projeto</spam> 7C0</h1>
+                    <h1><span class="highlight">Projeto</span> 7C0</h1>
                 </div>
                 <nav>
                     <ul>
@@ -49,7 +50,7 @@
         <section id="newsletter">
             <div class="container">
                 <h1>Receba Nossa Newsletter</h1>
-                <form action="process.php">
+                <form onsubmit="myAlert(); return false;">
                     <input type="email" placeholder="Digite seu e-mail...">
                     <button type="submit" class="button_1">Inscreva-se</button>                </form>
             </div>

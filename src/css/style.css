@@ -82,6 +82,7 @@ body{
     font-family: Arial, Helvetica, sans-serif;
     font-size: 15px;
     line-height: 1.5;
+    margin: 0; /* Removes the default 8px gap around the header and footer. */
     padding: 0;
     background-color: #f4f4f4;
 }
@@ -140,6 +141,7 @@ body{
     text-align: center;
     width: 30%; /* Again, to be responsivem we set a percentage value. */ 
     padding: 25px;
+    box-sizing: border-box; /* Padding stays inside the 30% so the three boxes fit side by side. */
 }
 
 #boxes img{
@@ -226,6 +228,7 @@ footer{
     #newsletter form input[type="email"], .quote input, .quote textarea{
         width: 100%;
         margin-bottom: 5px;
+        box-sizing: border-box; /* Padding stays inside the 100% so the fields fit the screen. */
     }    
 }
 
