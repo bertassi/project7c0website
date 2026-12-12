@@ -115,7 +115,9 @@ body{
     background: #808080;
 }
 
-#newsletter h1{    
+#newsletter h2{ /* Was h1: same size and spacing as the browser default for h1. */
+    font-size: 2em;
+    margin: 0.67em 0;
     float: left;
 }
 
@@ -128,6 +130,13 @@ body{
     padding: 4px;
     height: 25px;
     width: 250px;
+}
+
+/* Section headings (were h3): same size and spacing as the browser default for h3. */
+
+#boxes h2, .dark h2, ul#services h2{
+    font-size: 1.17em;
+    margin: 1em 0;
 }
 
 /* Boxes */
@@ -150,7 +159,7 @@ body{
 
 /* Main-col */
 
-article#main-col{
+#main-col{
     float: left;
     width: 65%;
 }
@@ -194,10 +203,10 @@ footer{
     header #branding,
     header nav, 
     header nav li, 
-    #newsletter h1, 
+    #newsletter h2, 
     #newsletter form,
     #boxes .box,
-    article#main-col,
+    #main-col,
     aside#sidebar{ /* The branding and other itens will be on top of each other. */
         float: none;
         text-align: center;
