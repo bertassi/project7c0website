@@ -45,6 +45,7 @@ header a{ /* CSS for the header links. */
     text-decoration: none; /* Remove underline. */
     text-transform: uppercase; /* We don't have to use uppercases in the HTML markup. */
     font-size: 16px;
+    white-space: nowrap; /* Keeps "Código-Fonte" on one line instead of breaking at the hyphen. */
 }
 
 header li{
@@ -72,8 +73,7 @@ header .highlight, header .current a{
 }
 
 header a:hover{ /* When you pass the mouse over the nav the text will change its colors. */
-    color: #cccccc;
-    font-weight: bold;
+    color: #cccccc; /* No bold here: a wider bold word pushed the other links and the menu moved. */
 }
 
 /* Body */

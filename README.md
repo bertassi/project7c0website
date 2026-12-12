@@ -29,7 +29,7 @@ O site tem quatro páginas, todas em `src/`:
 | [src/team.html](src/team.html) | A equipe. |
 | [src/source.html](src/source.html) | Como usar o código-fonte e um formulário de contato. |
 
-A página de código-fonte ainda está em construção. Suas três seções (APIs do Twitter, código Python e código no GitHub) dizem apenas "Em breve.". O formulário de contato também não funciona: o JavaScript local ([src/js/scripts.js](src/js/scripts.js)) mostra um aviso de funcionalidade futura ao clicar em qualquer campo ou botão, e o formulário não tem `action` (o envio, via `getaquote.php`, ainda não foi implementado).
+A página de código-fonte descreve as três partes técnicas do projeto: as APIs do Twitter, o código Python e o código no GitHub. O formulário de contato não funciona: o JavaScript local ([src/js/scripts.js](src/js/scripts.js)) mostra um aviso de funcionalidade futura ao clicar em qualquer campo ou botão, e o formulário não tem `action` (o envio, via `getaquote.php`, ainda não foi implementado).
 
 O resto de `src/` guarda os recursos de apoio:
 
